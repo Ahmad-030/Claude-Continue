@@ -1,0 +1,9 @@
+# NEVER commit these: they contain copies of your Chrome profiles and logins
+chrome_copies/
+claude_downloads/
+debug/
+claude_continue_settings.json
+
+__pycache__/
+*.pyc
+*.zip
